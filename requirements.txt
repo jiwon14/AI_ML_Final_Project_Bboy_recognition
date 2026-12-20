@@ -1,0 +1,9 @@
+# Python 3.9
+numpy==1.26.4
+torch==2.8.0
+matplotlib==3.9.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+pillow==11.3.0
+scipy==1.13.1
+imageio-ffmpeg==0.6.0

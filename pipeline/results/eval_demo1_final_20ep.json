@@ -1,0 +1,103 @@
+{
+  "split": "demo1",
+  "tag": "final_20ep",
+  "smooth": 1,
+  "n_windows": 223,
+  "n_clips": 12,
+  "per_seed_mean": {
+    "window_acc": [
+      0.9835575485799701,
+      0.002113921617897009
+    ],
+    "macro_acc": [
+      0.9866118490406915,
+      0.0025344329074786626
+    ],
+    "clip_acc": [
+      1.0,
+      0.0
+    ],
+    "group_acc": [
+      0.9835575485799701,
+      0.002113921617897009
+    ]
+  },
+  "seed_average": {
+    "window_acc": 0.9820627802690582,
+    "macro_acc": 0.9848197343453511,
+    "clip_acc": 1.0,
+    "group_acc": 0.9820627802690582
+  },
+  "per_class_recall": {
+    "toprock": 1.0,
+    "footwork": 1.0,
+    "windmill": 1.0,
+    "flare": 0.968,
+    "headspin": 0.941,
+    "freeze": 1.0
+  },
+  "per_clip_acc": {
+    "demo1/flare/flare_BboyRilla": 0.944,
+    "demo1/flare/flare_SezaiCoban": 1.0,
+    "demo1/footwork/footwork_Hatsolo": 1.0,
+    "demo1/footwork/footwork_MrIsaac6": 1.0,
+    "demo1/freeze/freeze_Bboysnoopy18": 1.0,
+    "demo1/freeze/freeze_HowcastArtsRec": 1.0,
+    "demo1/headspin/headspin_SpinBoyJim": 1.0,
+    "demo1/headspin/headspin_Xq2z": 0.897,
+    "demo1/toprock/toprock_MagnusMagneto": 1.0,
+    "demo1/toprock/toprock_dinhspiration": 1.0,
+    "demo1/windmill/windmill_BAREN": 1.0,
+    "demo1/windmill/windmill_BboyHiro10": 1.0
+  },
+  "confusion": [
+    [
+      42,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      33,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      30,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      48,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      36
+    ]
+  ]
+}

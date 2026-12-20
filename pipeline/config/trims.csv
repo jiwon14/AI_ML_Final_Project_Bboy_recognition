@@ -1,0 +1,18 @@
+clip,keep_start_s,keep_end_s,reason
+demo1/flare/flare_SezaiCoban,0,7.25,ends sitting after the last flare
+demo1/headspin/headspin_Xq2z,0,17.5,bystander walks into frame from 17.5 s
+demo2/flare/flare_BboyGreenZillah,0,7.3,stands up from 7.5 s
+demo2/footwork/footwork_BimalRana,0,6.9,rises to standing from 7.0 s
+train/flare/basic_flare_VishalJaiswar,0,10.25,stands up from 10.5 s
+train/footwork/6_step_Andrewdejay,0,11.0,stands up from 11.25 s (end card)
+train/footwork/6_step_DJRaphi,0,6.2,ends in a posed crouch from 6.3 s
+train/freeze/headstand_freeze_VincaniTV,0,7.3,outro collage from 7.38 s
+train/freeze/headstand_freeze_wilfage0,0.75,9.25,entry before 0.75 s and exit after 9.25 s
+train/headspin/continuous_headspin_KHIPHOP_BboyBoom,0,29.75,exits the headspin from 30 s
+train/headspin/continuous_headspin_NoodleGamblerz,0,11.1,falls out of the spin from 11.25 s
+train/headspin/tap_headspin_peethus,0,9.3,stands up from 9.5 s
+train/toprock/salsa_step_SoulboxDanceSchool,0,12.0,walks to the camera from 12.25 s
+train/windmill/basic_windmill_JeonjuNamja,0,11.2,lies down after the last rotation
+train/windmill/munchmill_BboyYulen,0,6.6,switches to a headstand at 6.75 s then stands up
+train/windmill/nutcracker_WillieThao,0,7.9,gets up from 8.0 s
+train/windmill/nutcracker_joe,0,6.75,ends in a crouch at 7.0 s

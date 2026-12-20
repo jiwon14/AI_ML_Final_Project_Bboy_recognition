@@ -1,0 +1,20 @@
+{
+  "tag": "E_r2_bn_c3_x2cv_cos",
+  "model": "r2_bn",
+  "feat": "pos",
+  "aug": [],
+  "data": "c3",
+  "extra": "demo2_cv",
+  "folds": 6,
+  "ls": 0.0,
+  "wd": 0.0,
+  "cos": true,
+  "variant": "E",
+  "epochs": 20,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_train_windows": 914
+}

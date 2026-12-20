@@ -1,0 +1,116 @@
+{
+  "split": "demo3",
+  "tag": "final_20ep",
+  "smooth": 1,
+  "n_windows": 243,
+  "n_clips": 12,
+  "per_seed_mean": {
+    "window_acc": [
+      0.9561042524005486,
+      0.005132589007920334
+    ],
+    "macro_acc": [
+      0.9612053729232946,
+      0.004678350817978515
+    ],
+    "clip_acc": [
+      1.0,
+      0.0
+    ],
+    "group_acc": [
+      0.9986282578875172,
+      0.001939936299551562
+    ]
+  },
+  "seed_average": {
+    "window_acc": 0.9588477366255144,
+    "macro_acc": 0.9637681159420289,
+    "clip_acc": 1.0,
+    "group_acc": 1.0
+  },
+  "per_class_recall": {
+    "toprock": 1.0,
+    "footwork": 1.0,
+    "windmill": 0.891,
+    "flare": 1.0,
+    "headspin": 1.0,
+    "freeze": 1.0
+  },
+  "per_clip_acc": {
+    "demo3/flare/flare_BboyAchraf": 1.0,
+    "demo3/flare/flare_Hironaga": 1.0,
+    "demo3/footwork/footwork_BboyIntact": 1.0,
+    "demo3/footwork/footwork_Razzy": 1.0,
+    "demo3/freeze/freeze_BboyGrace": 1.0,
+    "demo3/freeze/freeze_DearhWish": 1.0,
+    "demo3/headspin/headspin_Gyomecore": 1.0,
+    "demo3/headspin/headspin_RozMashka": 1.0,
+    "demo3/toprock/toprock_Chupriside": 1.0,
+    "demo3/toprock/toprock_PieChienTeddie": 1.0,
+    "demo3/windmill/windmill_Airmaxtv": 1.0,
+    "demo3/windmill/windmill_CoachSambo": 0.783
+  },
+  "confusion": [
+    [
+      41,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      39,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      41,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      30,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      45,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      42
+    ]
+  ],
+  "fix_isolated": {
+    "changed": 5,
+    "fixed": 5,
+    "broken": 0,
+    "window_acc": [
+      0.9588477366255144,
+      0.9794238683127572
+    ],
+    "macro_acc": [
+      0.9637681159420289,
+      0.9818840579710145
+    ]
+  }
+}

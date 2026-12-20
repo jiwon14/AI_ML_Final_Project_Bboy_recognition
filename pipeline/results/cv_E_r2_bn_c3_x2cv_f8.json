@@ -1,0 +1,87 @@
+{
+  "tag": "E_r2_bn_c3_x2cv_f8",
+  "model": "r2_bn",
+  "feat": "pos",
+  "aug": [],
+  "data": "c3",
+  "extra": "demo2_cv",
+  "folds": 8,
+  "variant": "E",
+  "cv": {
+    "window_acc": [
+      0.9611279852835534,
+      0.03420078970660284
+    ],
+    "macro_acc": [
+      0.9530269727226965,
+      0.04182957661309618
+    ],
+    "clip_acc": [
+      0.9930555555555557,
+      0.03330438557856054
+    ],
+    "group_acc": [
+      0.9766679959180111,
+      0.021431387008023026
+    ]
+  },
+  "train_macro": 0.9982037280025232,
+  "per_class_clipmean": {
+    "flare": 0.921,
+    "footwork": 0.979,
+    "freeze": 0.903,
+    "headspin": 0.977,
+    "toprock": 1.0,
+    "windmill": 0.938
+  },
+  "per_clip_acc": {
+    "demo2/flare/flare_BboyGreenZillah": 1.0,
+    "demo2/flare/flare_Mystery": 1.0,
+    "demo2/footwork/footwork_BboySPAX": 0.97,
+    "demo2/footwork/footwork_BimalRana": 1.0,
+    "demo2/freeze/freeze_SunnyBind": 1.0,
+    "demo2/freeze/freeze_TIromi": 0.548,
+    "demo2/headspin/headspin_AichiOno": 1.0,
+    "demo2/headspin/headspin_BgirlMegan": 1.0,
+    "demo2/toprock/toprock_BgirlLaurakle": 1.0,
+    "demo2/toprock/toprock_DanceMovesWithAshish": 1.0,
+    "demo2/windmill/windmill_GASIGA_BboyBochang": 1.0,
+    "demo2/windmill/windmill_SeongjiSsam": 1.0,
+    "train/flare/basic_flare_BboyChannelH": 0.982,
+    "train/flare/basic_flare_BboyWenxian": 0.833,
+    "train/flare/basic_flare_Kabrikkito": 1.0,
+    "train/flare/basic_flare_KoreanRoc": 0.55,
+    "train/flare/basic_flare_LucaCabrini": 1.0,
+    "train/flare/basic_flare_VishalJaiswar": 1.0,
+    "train/footwork/3_step_Kaio": 0.94,
+    "train/footwork/3_step_RoxRite": 0.952,
+    "train/footwork/4_step_BboyRomka": 1.0,
+    "train/footwork/4_step_RAIN": 1.0,
+    "train/footwork/6_step_Andrewdejay": 1.0,
+    "train/footwork/6_step_DJRaphi": 0.97,
+    "train/freeze/baby_freeze_BgirlBonita": 0.896,
+    "train/freeze/baby_freeze_JeremyG_CoolAzn": 1.0,
+    "train/freeze/chair_freeze_BboySloth": 0.933,
+    "train/freeze/chair_freeze_RedBullBCOne_BgirlAT": 1.0,
+    "train/freeze/headstand_freeze_VincaniTV": 0.846,
+    "train/freeze/headstand_freeze_wilfage0": 1.0,
+    "train/headspin/continuous_headspin_KHIPHOP_BboyBoom": 1.0,
+    "train/headspin/continuous_headspin_NoodleGamblerz": 1.0,
+    "train/headspin/drill_ChoiJeonggil": 0.968,
+    "train/headspin/drill_SPNYBeats": 0.983,
+    "train/headspin/tap_headspin_SikTrix_JMan": 0.867,
+    "train/headspin/tap_headspin_peethus": 1.0,
+    "train/toprock/cross_step_GoodvibeSoothes": 1.0,
+    "train/toprock/cross_step_UCCrew": 1.0,
+    "train/toprock/indian_step_LeilaAzimpour": 1.0,
+    "train/toprock/indian_step_OmarTheArtist": 1.0,
+    "train/toprock/salsa_step_BreakItDown": 1.0,
+    "train/toprock/salsa_step_SoulboxDanceSchool": 1.0,
+    "train/windmill/basic_windmill_JeonjuNamja": 0.9,
+    "train/windmill/basic_windmill_SublueTV": 1.0,
+    "train/windmill/munchmill_BboyYulen": 0.939,
+    "train/windmill/munchmill_HonzaUprockers": 0.667,
+    "train/windmill/nutcracker_WillieThao": 1.0,
+    "train/windmill/nutcracker_joe": 1.0
+  }
+}

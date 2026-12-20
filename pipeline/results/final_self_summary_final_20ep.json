@@ -1,0 +1,51 @@
+{
+  "tag": "final_20ep",
+  "windows": 96,
+  "n_models": 3,
+  "raw": {
+    "inside": {
+      "n": 65,
+      "acc": 0.9538461538461539
+    },
+    "boundary": {
+      "n": 2,
+      "acc": 1.0
+    }
+  },
+  "fix_isolated_changed": [
+    "30.0s toprock->footwork"
+  ],
+  "unsure": {
+    "threshold": 0.5,
+    "n": 0,
+    "wrong_among": 0
+  },
+  "inside": {
+    "n": 65,
+    "acc": 0.9538461538461539,
+    "errors": [
+      "22.0s footwork->flare",
+      "22.5s footwork->flare",
+      "23.0s footwork->flare"
+    ]
+  },
+  "boundary": {
+    "n": 2,
+    "acc": 1.0,
+    "errors": []
+  },
+  "none": {
+    "n": 29,
+    "predicted": {
+      "toprock": 9,
+      "footwork": 14,
+      "flare": 1,
+      "freeze": 5
+    }
+  },
+  "per_move": {
+    "toprock": 1.0,
+    "footwork": 0.8695652173913043,
+    "freeze": 1.0
+  }
+}

@@ -1,0 +1,8 @@
+start_s,end_s,label,note
+0.00,16.00,toprock,standing toprock steps (cross / kick steps)
+16.00,17.00,none,going down to the floor (crouch, hands down)
+17.00,29.00,footwork,floor footwork (hands on the floor)
+29.00,36.50,none,sits down and rests (29.5-32), kneels and prepares (32-36.5)
+36.50,39.00,none,headstand entry (head and hands down, legs tucked)
+39.00,45.00,freeze,tripod headstand freeze (legs up; tuck -> straight at 43.5-44.8)
+45.00,48.70,none,comes down and kneels
