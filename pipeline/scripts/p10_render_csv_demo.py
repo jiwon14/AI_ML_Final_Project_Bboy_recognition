@@ -29,7 +29,8 @@ def draw_frame(part, frame, elapsed, duration, fonts):
     pose = part["pose"][frame]
     actual = part["truth"][frame]
     predicted = int(part["pred"][frame])
-    confidence = float(part["prob"][frame][predicted])
+    probabilities = part["prob"][frame]
+    confidence = float(probabilities[predicted])
     has_move = actual in CLASSES
     correct = has_move and CLASSES[predicted] == actual
     status, accent = ("전환 · 휴식", MUTED)
@@ -51,15 +52,27 @@ def draw_frame(part, frame, elapsed, duration, fonts):
         draw.text((297, 293), "이 프레임의 관절 좌표 없음", font=detail, fill=MUTED, anchor="mm")
 
     draw.rounded_rectangle((583, 100, 932, 464), radius=14, fill="white")
-    draw.text((607, 119), "정답 동작", font=label, fill=MUTED)
+    draw.text((607, 113), "정답 동작", font=label, fill=MUTED)
     truth_name = CLASSES_KO[CLASSES.index(actual)] if has_move else "동작 없음"
-    draw.text((607, 150), truth_name, font=large, fill=INK)
-    draw.line((607, 218, 908, 218), fill="#D7E1EB", width=1)
-    draw.text((607, 239), "모델 예측", font=label, fill=MUTED)
-    draw.text((607, 268), CLASSES_KO[predicted], font=large, fill=accent)
-    draw.text((607, 341), "예측한 동작의 확률", font=label, fill=MUTED)
-    draw.text((607, 372), f"{confidence:.1%}", font=large, fill=accent)
-    draw.text((908, 428), status, font=detail, fill=accent, anchor="ra")
+    draw.text((607, 139), truth_name, font=large, fill=INK)
+    draw.line((607, 193, 908, 193), fill="#D7E1EB", width=1)
+    draw.text((607, 202), "모델 예측", font=label, fill=MUTED)
+    draw.text((908, 205), status, font=detail, fill=accent, anchor="ra")
+    draw.text((607, 226), CLASSES_KO[predicted], font=large, fill=accent)
+    draw.text((908, 226), f"{confidence:.1%}", font=large, fill=accent, anchor="ra")
+
+    draw.line((607, 280, 908, 280), fill="#D7E1EB", width=1)
+    draw.text((607, 291), "다른 동작의 확률", font=label, fill=MUTED)
+    other_labels = (index for index in range(len(CLASSES_KO)) if index != predicted)
+    for row, index in enumerate(other_labels):
+        y = 322 + 24 * row
+        probability = float(probabilities[index])
+        draw.text((607, y), CLASSES_KO[index], font=detail, fill=INK)
+        draw.rounded_rectangle((725, y + 8, 831, y + 14), radius=3, fill="#E6EEF5")
+        bar_width = round(106 * probability)
+        if bar_width:
+            draw.rounded_rectangle((725, y + 8, 725 + bar_width, y + 14), radius=3, fill=BLUE)
+        draw.text((908, y), f"{probability:.1%}", font=detail, fill=MUTED, anchor="ra")
 
     draw.rounded_rectangle((29, 491, 931, 499), radius=4, fill="#D7E1EB")
     marker = 29 + round(902 * (elapsed + 1 / FPS) / duration)
